@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.app.publisher"
-version = "6.1"
+version = "6.2.dev0"
 description = "Implementations and means for configuration of Zope 3-style views and resources."
 license = "ZPL-2.1"
 classifiers = [
